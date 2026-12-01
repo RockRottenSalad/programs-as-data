@@ -1,0 +1,168 @@
+Micro-Java compiler v 1.00 of 2026-05-14
+
+VERBOSE: System Information
+  Framework: .NET 10.0.15
+  Environment.Version: 10.0.15
+  OS: NixOS 26.05 (Yarara)
+  OS Acrhitecture: X64
+Compiling JavaEx/ex59.java to JavaEx/ex59.out.
+
+
+VERBOSE: Parsing file JavaEx/ex59.java
+
+VERBOSE: Program after parsing: 
+class A extends Object {
+  int i;
+
+  void f(int j) { 
+    this.i = (1 + j);
+    println(this.i);
+  }
+}
+
+class Main extends A {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(1);
+    super.f(2);
+  }
+}
+
+VERBOSE: Program after Return and Reachability Analysis: 
+class A extends Object {
+  int i;
+
+  void f(int j) { 
+    this.i = (1 + j);
+    println(this.i);
+    return;
+  }
+}
+
+class Main extends A {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(1);
+    super.f(2);
+    return;
+  }
+}
+
+VERBOSE: Class hierarchy: 
+Object <- A <- Main
+
+
+VERBOSE: Program as class hierarchy: 
+
+
+class Object extends  {
+}
+
+class A extends Object {
+  int i;
+
+  void f(int j) { 
+    this.i = (1 + j);
+    println(this.i);
+    return;
+  }
+}
+
+class Main extends A {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(1);
+    super.f(2);
+    return;
+  }
+}
+
+
+VERBOSE: Class Table for Main: 
+(main, ()): () -> void
+(f, (int)): (int) -> void
+i: int
+Class Table for A: 
+(f, (int)): (int) -> void
+i: int
+Class Table for Object: 
+
+
+
+VERBOSE: Program with types as class hierarchy: 
+
+
+class Object extends  {
+}
+
+class A extends Object {
+  int i;
+
+  void f(int j) { 
+    this(A).i(int) = (1(int) + j(int))(int);
+    println(this(A).i(int))(int);
+    return;
+  }
+}
+
+class Main extends A {
+  void main() { 
+    A a;
+    a(A) = new A()(A);
+    a(A).f(1(int)) vSig(f, (int))(void);
+    super(A).f(2(int)) vSig(f, (int))(void);
+    return;
+  }
+}
+
+
+VERBOSE: Program after A-normalization for GC: 
+
+class Object extends  {
+}
+
+class A extends Object {
+  int i;
+
+  void f(int j) { 
+    this(A).i(int) = (1(int) + j(int))(int);
+    println(this(A).i(int))(int);
+    return;
+  }
+}
+
+class Main extends A {
+  void main() { 
+    A a;
+    a(A) = new A()(A);
+    a(A).f(1(int)) vSig(f, (int))(void);
+    super(A).f(2(int)) vSig(f, (int))(void);
+    return;
+  }
+}
+
+VERBOSE: Compiling file JavaEx/ex59.java
+
+VERBOSE: Class Environment: 
+  A (L3_class_A): Object:
+  Field Environment with next offset 2:
+    A.i:int -> 1
+  vTable Environment with next offset 1:
+    (f, (int)) -> (0,L2_f)
+  Main (L5_class_Main): A:
+  Field Environment with next offset 2:
+    A.i:int -> 1
+  vTable Environment with next offset 2:
+    (f, (int)) -> (0,L2_f)
+    (main, ()) -> (1,L4_main)
+  Object (L1_class_Object): :
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+
+
+VERBOSE: Compiled program has 68 bytecode instructions.
+

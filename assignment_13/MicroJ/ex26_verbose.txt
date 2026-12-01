@@ -1,0 +1,572 @@
+Micro-Java compiler v 1.00 of 2026-05-14
+
+VERBOSE: System Information
+  Framework: .NET 10.0.15
+  Environment.Version: 10.0.15
+  OS: NixOS 26.05 (Yarara)
+  OS Acrhitecture: X64
+Compiling JavaEx/ex26.java to JavaEx/ex26.out.
+
+
+VERBOSE: Parsing file JavaEx/ex26.java
+
+VERBOSE: Program after parsing: 
+class C extends Object {
+}
+
+class D extends C {
+}
+
+class A extends Object {
+  C f(C c) { 
+    println(1);
+    return new C();
+  }
+
+  boolean f(boolean x) { 
+    print(6);
+    return x;
+  }
+
+  C g(C c) { 
+    println(2);
+    return new C();
+  }
+}
+
+class B extends A {
+  D f(D d) { 
+    println(3);
+    return new D();
+  }
+
+  C g(C c) { 
+    println(4);
+    return new C();
+  }
+
+  D g(D d) { 
+    println(5);
+    return new D();
+  }
+
+  C superf(C c) { 
+    print(7);
+    return super.f(c);
+  }
+
+  C superf(D d) { 
+    print(8);
+    return super.f(d);
+  }
+
+  boolean superf(boolean x) { 
+    print(9);
+    return super.f(x);
+  }
+}
+
+class Main extends Object {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(new C());
+    B b;
+    b = new B();
+    D d;
+    d = b.f(new D());
+    C c;
+    c = b.f(new C());
+    C c2;
+    c2 = b.g(new C());
+    D d2;
+    d2 = b.g(new D());
+    C c3;
+    c3 = b.g(new D());
+    A ba;
+    ba = new B();
+    C c4;
+    c4 = ba.f(new D());
+    C c5;
+    c5 = ba.f(new C());
+    C c6;
+    c6 = ba.g(new C());
+    C c7;
+    c7 = ba.g(new D());
+    Object o;
+    o = ba.g(new D());
+    println(b.f(true));
+    b.superf(new C());
+    b.superf(new D());
+    print(b.superf(false));
+  }
+}
+
+VERBOSE: Program after Return and Reachability Analysis: 
+class C extends Object {
+}
+
+class D extends C {
+}
+
+class A extends Object {
+  C f(C c) { 
+    println(1);
+    return new C();
+  }
+
+  boolean f(boolean x) { 
+    print(6);
+    return x;
+  }
+
+  C g(C c) { 
+    println(2);
+    return new C();
+  }
+}
+
+class B extends A {
+  D f(D d) { 
+    println(3);
+    return new D();
+  }
+
+  C g(C c) { 
+    println(4);
+    return new C();
+  }
+
+  D g(D d) { 
+    println(5);
+    return new D();
+  }
+
+  C superf(C c) { 
+    print(7);
+    return super.f(c);
+  }
+
+  C superf(D d) { 
+    print(8);
+    return super.f(d);
+  }
+
+  boolean superf(boolean x) { 
+    print(9);
+    return super.f(x);
+  }
+}
+
+class Main extends Object {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(new C());
+    B b;
+    b = new B();
+    D d;
+    d = b.f(new D());
+    C c;
+    c = b.f(new C());
+    C c2;
+    c2 = b.g(new C());
+    D d2;
+    d2 = b.g(new D());
+    C c3;
+    c3 = b.g(new D());
+    A ba;
+    ba = new B();
+    C c4;
+    c4 = ba.f(new D());
+    C c5;
+    c5 = ba.f(new C());
+    C c6;
+    c6 = ba.g(new C());
+    C c7;
+    c7 = ba.g(new D());
+    Object o;
+    o = ba.g(new D());
+    println(b.f(true));
+    b.superf(new C());
+    b.superf(new D());
+    print(b.superf(false));
+    return;
+  }
+}
+
+VERBOSE: Class hierarchy: 
+Object <- C <- D
+       <- A <- B
+       <- Main
+
+
+VERBOSE: Program as class hierarchy: 
+
+
+class Object extends  {
+}
+
+class C extends Object {
+}
+
+class D extends C {
+}
+
+class A extends Object {
+  C f(C c) { 
+    println(1);
+    return new C();
+  }
+
+  boolean f(boolean x) { 
+    print(6);
+    return x;
+  }
+
+  C g(C c) { 
+    println(2);
+    return new C();
+  }
+}
+
+class B extends A {
+  D f(D d) { 
+    println(3);
+    return new D();
+  }
+
+  C g(C c) { 
+    println(4);
+    return new C();
+  }
+
+  D g(D d) { 
+    println(5);
+    return new D();
+  }
+
+  C superf(C c) { 
+    print(7);
+    return super.f(c);
+  }
+
+  C superf(D d) { 
+    print(8);
+    return super.f(d);
+  }
+
+  boolean superf(boolean x) { 
+    print(9);
+    return super.f(x);
+  }
+}
+
+class Main extends Object {
+  void main() { 
+    A a;
+    a = new A();
+    a.f(new C());
+    B b;
+    b = new B();
+    D d;
+    d = b.f(new D());
+    C c;
+    c = b.f(new C());
+    C c2;
+    c2 = b.g(new C());
+    D d2;
+    d2 = b.g(new D());
+    C c3;
+    c3 = b.g(new D());
+    A ba;
+    ba = new B();
+    C c4;
+    c4 = ba.f(new D());
+    C c5;
+    c5 = ba.f(new C());
+    C c6;
+    c6 = ba.g(new C());
+    C c7;
+    c7 = ba.g(new D());
+    Object o;
+    o = ba.g(new D());
+    println(b.f(true));
+    b.superf(new C());
+    b.superf(new D());
+    print(b.superf(false));
+    return;
+  }
+}
+
+
+VERBOSE: Class Table for Main: 
+(main, ()): () -> void
+
+Class Table for B: 
+(superf, (boolean)): (boolean) -> boolean
+(superf, (D)): (D) -> C
+(superf, (C)): (C) -> C
+(g, (D)): (D) -> D
+(g, (C)): (C) -> C
+(f, (D)): (D) -> D
+(g, (C)): (C) -> C
+(f, (boolean)): (boolean) -> boolean
+(f, (C)): (C) -> C
+
+Class Table for A: 
+(g, (C)): (C) -> C
+(f, (boolean)): (boolean) -> boolean
+(f, (C)): (C) -> C
+
+Class Table for D: 
+
+
+Class Table for C: 
+
+
+Class Table for Object: 
+
+
+
+VERBOSE: Program with types as class hierarchy: 
+
+
+class Object extends  {
+}
+
+class C extends Object {
+}
+
+class D extends C {
+}
+
+class A extends Object {
+  C f(C c) { 
+    println(1(int))(int);
+    return new C()(C);
+  }
+
+  boolean f(boolean x) { 
+    print(6(int))(int);
+    return x(boolean);
+  }
+
+  C g(C c) { 
+    println(2(int))(int);
+    return new C()(C);
+  }
+}
+
+class B extends A {
+  D f(D d) { 
+    println(3(int))(int);
+    return new D()(D);
+  }
+
+  C g(C c) { 
+    println(4(int))(int);
+    return new C()(C);
+  }
+
+  D g(D d) { 
+    println(5(int))(int);
+    return new D()(D);
+  }
+
+  C superf(C c) { 
+    print(7(int))(int);
+    return super(A).f(c(C)) vSig(f, (C))(C);
+  }
+
+  C superf(D d) { 
+    print(8(int))(int);
+    return super(A).f(d(D)) vSig(f, (C))(C);
+  }
+
+  boolean superf(boolean x) { 
+    print(9(int))(int);
+    return super(A).f(x(boolean)) vSig(f, (boolean))(boolean);
+  }
+}
+
+class Main extends Object {
+  void main() { 
+    A a;
+    a(A) = new A()(A);
+    a(A).f(new C()(C)) vSig(f, (C))(C);
+    B b;
+    b(B) = new B()(B);
+    D d;
+    d(D) = b(B).f(new D()(D)) vSig(f, (D))(D);
+    C c;
+    c(C) = b(B).f(new C()(C)) vSig(f, (C))(C);
+    C c2;
+    c2(C) = b(B).g(new C()(C)) vSig(g, (C))(C);
+    D d2;
+    d2(D) = b(B).g(new D()(D)) vSig(g, (D))(D);
+    C c3;
+    c3(C) = b(B).g(new D()(D)) vSig(g, (D))(D);
+    A ba;
+    ba(A) = new B()(B);
+    C c4;
+    c4(C) = ba(A).f(new D()(D)) vSig(f, (C))(C);
+    C c5;
+    c5(C) = ba(A).f(new C()(C)) vSig(f, (C))(C);
+    C c6;
+    c6(C) = ba(A).g(new C()(C)) vSig(g, (C))(C);
+    C c7;
+    c7(C) = ba(A).g(new D()(D)) vSig(g, (C))(C);
+    Object o;
+    o(Object) = ba(A).g(new D()(D)) vSig(g, (C))(C);
+    println(b(B).f(true(boolean)) vSig(f, (boolean))(boolean))(boolean);
+    b(B).superf(new C()(C)) vSig(superf, (C))(C);
+    b(B).superf(new D()(D)) vSig(superf, (D))(C);
+    print(b(B).superf(false(boolean)) vSig(superf, (boolean))(boolean))(boolean);
+    return;
+  }
+}
+
+
+VERBOSE: Program after A-normalization for GC: 
+
+class Object extends  {
+}
+
+class C extends Object {
+}
+
+class D extends C {
+}
+
+class A extends Object {
+  C f(C c) { 
+    println(1(int))(int);
+    return new C()(C);
+  }
+
+  boolean f(boolean x) { 
+    print(6(int))(int);
+    return x(boolean);
+  }
+
+  C g(C c) { 
+    println(2(int))(int);
+    return new C()(C);
+  }
+}
+
+class B extends A {
+  D f(D d) { 
+    println(3(int))(int);
+    return new D()(D);
+  }
+
+  C g(C c) { 
+    println(4(int))(int);
+    return new C()(C);
+  }
+
+  D g(D d) { 
+    println(5(int))(int);
+    return new D()(D);
+  }
+
+  C superf(C c) { 
+    print(7(int))(int);
+    return super(A).f(c(C)) vSig(f, (C))(C);
+  }
+
+  C superf(D d) { 
+    print(8(int))(int);
+    return super(A).f(d(D)) vSig(f, (C))(C);
+  }
+
+  boolean superf(boolean x) { 
+    print(9(int))(int);
+    return super(A).f(x(boolean)) vSig(f, (boolean))(boolean);
+  }
+}
+
+class Main extends Object {
+  void main() { 
+    A a;
+    a(A) = new A()(A);
+    a(A).f(new C()(C)) vSig(f, (C))(C);
+    B b;
+    b(B) = new B()(B);
+    D d;
+    d(D) = b(B).f(new D()(D)) vSig(f, (D))(D);
+    C c;
+    c(C) = b(B).f(new C()(C)) vSig(f, (C))(C);
+    C c2;
+    c2(C) = b(B).g(new C()(C)) vSig(g, (C))(C);
+    D d2;
+    d2(D) = b(B).g(new D()(D)) vSig(g, (D))(D);
+    C c3;
+    c3(C) = b(B).g(new D()(D)) vSig(g, (D))(D);
+    A ba;
+    ba(A) = new B()(B);
+    C c4;
+    c4(C) = ba(A).f(new D()(D)) vSig(f, (C))(C);
+    C c5;
+    c5(C) = ba(A).f(new C()(C)) vSig(f, (C))(C);
+    C c6;
+    c6(C) = ba(A).g(new C()(C)) vSig(g, (C))(C);
+    C c7;
+    c7(C) = ba(A).g(new D()(D)) vSig(g, (C))(C);
+    Object o;
+    o(Object) = ba(A).g(new D()(D)) vSig(g, (C))(C);
+    println(b(B).f(true(boolean)) vSig(f, (boolean))(boolean))(boolean);
+    b(B).superf(new C()(C)) vSig(superf, (C))(C);
+    b(B).superf(new D()(D)) vSig(superf, (D))(C);
+    print(b(B).superf(false(boolean)) vSig(superf, (boolean))(boolean))(boolean);
+    return;
+  }
+}
+
+VERBOSE: Compiling file JavaEx/ex26.java
+
+VERBOSE: Class Environment: 
+  A (L7_class_A): Object:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 3:
+    (f, (boolean)) -> (1,L5_f)
+    (f, (C)) -> (0,L4_f)
+    (g, (C)) -> (2,L6_g)
+  B (L14_class_B): A:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 8:
+    (f, (boolean)) -> (1,L5_f)
+    (f, (C)) -> (0,L4_f)
+    (f, (D)) -> (3,L8_f)
+    (g, (C)) -> (2,L9_g)
+    (g, (D)) -> (4,L10_g)
+    (superf, (boolean)) -> (7,L13_superf)
+    (superf, (C)) -> (5,L11_superf)
+    (superf, (D)) -> (6,L12_superf)
+  C (L2_class_C): Object:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+
+  D (L3_class_D): C:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+
+  Main (L16_class_Main): Object:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 1:
+    (main, ()) -> (0,L15_main)
+  Object (L1_class_Object): :
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+
+
+VERBOSE: Compiled program has 362 bytecode instructions.
+

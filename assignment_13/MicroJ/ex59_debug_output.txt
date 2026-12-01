@@ -1,0 +1,524 @@
+Micro-Java compiler v 1.00 of 2026-05-14
+Compiling JavaEx/ex59.java to JavaEx/ex59.out.
+
+
+DEBUG Program AST after parsing: Program
+  [Classdec
+     ("A", "Object",
+      [Fielddec (TypI, "i", { line = 4
+                              column = 6 });
+       Methoddec
+         (TypV, "f", [(TypI, "j")],
+          Block
+            ([Stmt
+                (Expr
+                   (Assign
+                      (AccFld
+                         (Access (AccVar ("this", None, { line = 6
+                                                          column = 4 })), "i",
+                          None, { line = 6
+                                  column = 4 }),
+                       Prim2
+                         ("+", Cst (CstI 1, None, { line = 6
+                                                    column = 13 }),
+                          Access (AccVar ("j", None, { line = 6
+                                                       column = 17 })), None,
+                          { line = 6
+                            column = 15 }), { line = 6
+                                              column = 4 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("println",
+                       [Access
+                          (AccFld
+                             (Access (AccVar ("this", None, { line = 7
+                                                              column = 12 })),
+                              "i", None, { line = 7
+                                           column = 12 }))], None,
+                       { line = 7
+                         column = 4 })))], { line = 6
+                                             column = 4 }), { line = 5
+                                                              column = 7 })],
+      { line = 3
+        column = 6 });
+   Classdec
+     ("Main", "A",
+      [Methoddec
+         (TypV, "main", [],
+          Block
+            ([Dec (TypO "A", "a", { line = 13
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("a", None, { line = 13
+                                            column = 6 }),
+                       New ("A", None, { line = 13
+                                         column = 10 }), { line = 13
+                                                           column = 10 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("a", None, { line = 14
+                                                    column = 4 })), "f", None,
+                       [Cst (CstI 1, None, { line = 14
+                                             column = 8 })], None,
+                       { line = 14
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("super", None, { line = 15
+                                                        column = 4 })), "f",
+                       None, [Cst (CstI 2, None, { line = 15
+                                                   column = 12 })], None,
+                       { line = 15
+                         column = 4 })))], { line = 13
+                                             column = 4 }), { line = 12
+                                                              column = 7 })],
+      { line = 11
+        column = 6 })]
+
+DEBUG Program AST after Return and Reachability Analysis: Program
+  [Classdec
+     ("A", "Object",
+      [Fielddec (TypI, "i", { line = 4
+                              column = 6 });
+       Methoddec
+         (TypV, "f", [(TypI, "j")],
+          Block
+            ([Stmt
+                (Expr
+                   (Assign
+                      (AccFld
+                         (Access (AccVar ("this", None, { line = 6
+                                                          column = 4 })), "i",
+                          None, { line = 6
+                                  column = 4 }),
+                       Prim2
+                         ("+", Cst (CstI 1, None, { line = 6
+                                                    column = 13 }),
+                          Access (AccVar ("j", None, { line = 6
+                                                       column = 17 })), None,
+                          { line = 6
+                            column = 15 }), { line = 6
+                                              column = 4 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("println",
+                       [Access
+                          (AccFld
+                             (Access (AccVar ("this", None, { line = 7
+                                                              column = 12 })),
+                              "i", None, { line = 7
+                                           column = 12 }))], None,
+                       { line = 7
+                         column = 4 }))); Stmt (Return (None, { line = 0
+                                                                column = 0 }))],
+             { line = 6
+               column = 4 }), { line = 5
+                                column = 7 })], { line = 3
+                                                  column = 6 });
+   Classdec
+     ("Main", "A",
+      [Methoddec
+         (TypV, "main", [],
+          Block
+            ([Dec (TypO "A", "a", { line = 13
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("a", None, { line = 13
+                                            column = 6 }),
+                       New ("A", None, { line = 13
+                                         column = 10 }), { line = 13
+                                                           column = 10 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("a", None, { line = 14
+                                                    column = 4 })), "f", None,
+                       [Cst (CstI 1, None, { line = 14
+                                             column = 8 })], None,
+                       { line = 14
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("super", None, { line = 15
+                                                        column = 4 })), "f",
+                       None, [Cst (CstI 2, None, { line = 15
+                                                   column = 12 })], None,
+                       { line = 15
+                         column = 4 }))); Stmt (Return (None, { line = 0
+                                                                column = 0 }))],
+             { line = 13
+               column = 4 }), { line = 12
+                                column = 7 })], { line = 11
+                                                  column = 6 })]
+
+DEBUG Class hierarchy value: 
+Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Fielddec (TypI, "i", { line = 4
+                                  column = 6 });
+           Methoddec
+             (TypV, "f", [(TypI, "j")],
+              Block
+                ([Stmt
+                    (Expr
+                       (Assign
+                          (AccFld
+                             (Access (AccVar ("this", None, { line = 6
+                                                              column = 4 })),
+                              "i", None, { line = 6
+                                           column = 4 }),
+                           Prim2
+                             ("+", Cst (CstI 1, None, { line = 6
+                                                        column = 13 }),
+                              Access (AccVar ("j", None, { line = 6
+                                                           column = 17 })), None,
+                              { line = 6
+                                column = 15 }), { line = 6
+                                                  column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Access
+                              (AccFld
+                                 (Access
+                                    (AccVar ("this", None, { line = 7
+                                                             column = 12 })),
+                                  "i", None, { line = 7
+                                               column = 12 }))], None,
+                           { line = 7
+                             column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 6
+                                                           column = 4 }),
+              { line = 5
+                column = 7 })], { line = 3
+                                  column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("Main", "A",
+              [Methoddec
+                 (TypV, "main", [],
+                  Block
+                    ([Dec (TypO "A", "a", { line = 13
+                                            column = 6 });
+                      Stmt
+                        (Expr
+                           (Assign
+                              (AccVar ("a", None, { line = 13
+                                                    column = 6 }),
+                               New ("A", None, { line = 13
+                                                 column = 10 }), { line = 13
+                                                                   column = 10 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access (AccVar ("a", None, { line = 14
+                                                            column = 4 })), "f",
+                               None, [Cst (CstI 1, None, { line = 14
+                                                           column = 8 })], None,
+                               { line = 14
+                                 column = 4 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access (AccVar ("super", None, { line = 15
+                                                                column = 4 })),
+                               "f", None, [Cst (CstI 2, None, { line = 15
+                                                                column = 12 })],
+                               None, { line = 15
+                                       column = 4 })));
+                      Stmt (Return (None, { line = 0
+                                            column = 0 }))], { line = 13
+                                                               column = 4 }),
+                  { line = 12
+                    column = 7 })], { line = 11
+                                      column = 6 }), [])])])
+
+
+DEBUG Program AST with types as class hierarchy: 
+Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Fielddec (TypI, "i", { line = 4
+                                  column = 6 });
+           Methoddec
+             (TypV, "f", [(TypI, "j")],
+              Block
+                ([Stmt
+                    (Expr
+                       (Assign
+                          (AccFld
+                             (Access
+                                (AccVar
+                                   ("this", Some (TypO "A"), { line = 6
+                                                               column = 4 })),
+                              "i", Some TypI, { line = 6
+                                                column = 4 }),
+                           Prim2
+                             ("+", Cst (CstI 1, Some TypI, { line = 6
+                                                             column = 13 }),
+                              Access (AccVar ("j", Some TypI, { line = 6
+                                                                column = 17 })),
+                              Some TypI, { line = 6
+                                           column = 15 }), { line = 6
+                                                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Access
+                              (AccFld
+                                 (Access
+                                    (AccVar
+                                       ("this", Some (TypO "A"), { line = 7
+                                                                   column = 12 })),
+                                  "i", Some TypI, { line = 7
+                                                    column = 12 }))], Some TypI,
+                           { line = 7
+                             column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 6
+                                                           column = 4 }),
+              { line = 5
+                column = 7 })], { line = 3
+                                  column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("Main", "A",
+              [Methoddec
+                 (TypV, "main", [],
+                  Block
+                    ([Dec (TypO "A", "a", { line = 13
+                                            column = 6 });
+                      Stmt
+                        (Expr
+                           (Assign
+                              (AccVar ("a", Some (TypO "A"), { line = 13
+                                                               column = 6 }),
+                               New ("A", Some (TypO "A"), { line = 13
+                                                            column = 10 }),
+                               { line = 13
+                                 column = 10 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access
+                                 (AccVar ("a", Some (TypO "A"), { line = 14
+                                                                  column = 4 })),
+                               "f", Some ("f", [TypI]),
+                               [Cst (CstI 1, Some TypI, { line = 14
+                                                          column = 8 })],
+                               Some TypV, { line = 14
+                                            column = 4 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access
+                                 (AccVar
+                                    ("super", Some (TypO "A"), { line = 15
+                                                                 column = 4 })),
+                               "f", Some ("f", [TypI]),
+                               [Cst (CstI 2, Some TypI, { line = 15
+                                                          column = 12 })],
+                               Some TypV, { line = 15
+                                            column = 4 })));
+                      Stmt (Return (None, { line = 0
+                                            column = 0 }))], { line = 13
+                                                               column = 4 }),
+                  { line = 12
+                    column = 7 })], { line = 11
+                                      column = 6 }), [])])])
+
+
+DEBUG Program AST after A-normalization for GC: Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Fielddec (TypI, "i", { line = 4
+                                  column = 6 });
+           Methoddec
+             (TypV, "f", [(TypI, "j")],
+              Block
+                ([Stmt
+                    (Expr
+                       (Assign
+                          (AccFld
+                             (Access
+                                (AccVar
+                                   ("this", Some (TypO "A"), { line = 6
+                                                               column = 4 })),
+                              "i", Some TypI, { line = 6
+                                                column = 4 }),
+                           Prim2
+                             ("+", Cst (CstI 1, Some TypI, { line = 6
+                                                             column = 13 }),
+                              Access (AccVar ("j", Some TypI, { line = 6
+                                                                column = 17 })),
+                              Some TypI, { line = 6
+                                           column = 15 }), { line = 6
+                                                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Access
+                              (AccFld
+                                 (Access
+                                    (AccVar
+                                       ("this", Some (TypO "A"), { line = 7
+                                                                   column = 12 })),
+                                  "i", Some TypI, { line = 7
+                                                    column = 12 }))], Some TypI,
+                           { line = 7
+                             column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 6
+                                                           column = 4 }),
+              { line = 5
+                column = 7 })], { line = 3
+                                  column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("Main", "A",
+              [Methoddec
+                 (TypV, "main", [],
+                  Block
+                    ([Dec (TypO "A", "a", { line = 13
+                                            column = 6 });
+                      Stmt
+                        (Expr
+                           (Assign
+                              (AccVar ("a", Some (TypO "A"), { line = 13
+                                                               column = 6 }),
+                               New ("A", Some (TypO "A"), { line = 13
+                                                            column = 10 }),
+                               { line = 13
+                                 column = 10 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access
+                                 (AccVar ("a", Some (TypO "A"), { line = 14
+                                                                  column = 4 })),
+                               "f", Some ("f", [TypI]),
+                               [Cst (CstI 1, Some TypI, { line = 14
+                                                          column = 8 })],
+                               Some TypV, { line = 14
+                                            column = 4 })));
+                      Stmt
+                        (Expr
+                           (Call
+                              (Access
+                                 (AccVar
+                                    ("super", Some (TypO "A"), { line = 15
+                                                                 column = 4 })),
+                               "f", Some ("f", [TypI]),
+                               [Cst (CstI 2, Some TypI, { line = 15
+                                                          column = 12 })],
+                               Some TypV, { line = 15
+                                            column = 4 })));
+                      Stmt (Return (None, { line = 0
+                                            column = 0 }))], { line = 13
+                                                               column = 4 }),
+                  { line = 12
+                    column = 7 })], { line = 11
+                                      column = 6 }), [])])])
+
+DEBUG Main method with label L4_main found in class L5_class_Main with vTable index 1
+
+DEBUG Bytecode: 
+     0: PUSHLAB L5_class_Main
+     2: CSTI 0
+     4: HEAPALLOC 4 2
+     7: HEAPCOPY 2
+     9: LDARGS 0
+    11: VCALL 1 1
+    14: STOP
+LABEL L5_class_Main
+    15: LabelAddr L2_f
+    16: LabelAddr L4_main
+LABEL L4_main
+    17: NIL
+    18: GETBP
+    19: CSTI 1
+    21: ADD
+    22: STACKADDR
+    23: PUSHLAB L3_class_A
+    25: CSTI 0
+    27: HEAPALLOC 4 2
+    30: HEAPCOPY 2
+    32: STD
+    33: INCSP -1
+    35: GETBP
+    36: CSTI 1
+    38: ADD
+    39: STACKADDR
+    40: LDD
+    41: CSTI 1
+    43: VCALL 2 0
+    46: INCSP -1
+    48: GETBP
+    49: CSTI 0
+    51: ADD
+    52: STACKADDR
+    53: LDD
+    54: CSTI 2
+    56: CALL 2 L2_f
+    59: INCSP -1
+    61: RET 1
+    63: INCSP -1
+LABEL L3_class_A
+    65: LabelAddr L2_f
+LABEL L2_f
+    66: GETBP
+    67: CSTI 0
+    69: ADD
+    70: STACKADDR
+    71: LDD
+    72: CSTI 1
+    74: HEAPADDR
+    75: CSTI 1
+    77: GETBP
+    78: CSTI 1
+    80: ADD
+    81: STACKADDR
+    82: LDD
+    83: ADD
+    84: STD
+    85: INCSP -1
+    87: GETBP
+    88: CSTI 0
+    90: ADD
+    91: STACKADDR
+    92: LDD
+    93: CSTI 1
+    95: HEAPADDR
+    96: LDD
+    97: PRINTI
+    98: PRINTNL
+    99: INCSP -1
+   101: RET 1
+   103: INCSP 0
+LABEL L1_class_Object
+
+DEBUG Machine.code2insts.LabEnv: [("L1_class_Object", 105); ("L2_f", 66); ("L3_class_A", 65); ("L4_main", 17);
+ ("L5_class_Main", 15)]

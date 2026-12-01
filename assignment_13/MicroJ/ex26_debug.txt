@@ -1,0 +1,2706 @@
+Micro-Java compiler v 1.00 of 2026-05-14
+Compiling JavaEx/ex26.java to JavaEx/ex26.out.
+
+
+DEBUG Program AST after parsing: Program
+  [Classdec ("C", "Object", [], { line = 4
+                                  column = 6 });
+   Classdec ("D", "C", [], { line = 5
+                             column = 6 });
+   Classdec
+     ("A", "Object",
+      [Methoddec
+         (TypO "C", "f", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 1, None, { line = 9
+                                                        column = 12 })], None,
+                       { line = 9
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 10
+                                            column = 11 })), { line = 10
+                                                               column = 11 }))],
+             { line = 9
+               column = 4 }), { line = 8
+                                column = 4 });
+       Methoddec
+         (TypB, "f", [(TypB, "x")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 6, None, { line = 16
+                                                      column = 10 })], None,
+                       { line = 16
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (Access (AccVar ("x", None, { line = 17
+                                                       column = 11 }))),
+                    { line = 17
+                      column = 11 }))], { line = 16
+                                          column = 4 }), { line = 15
+                                                           column = 10 });
+       Methoddec
+         (TypO "C", "g", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 2, None, { line = 21
+                                                        column = 12 })], None,
+                       { line = 21
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 22
+                                            column = 11 })), { line = 22
+                                                               column = 11 }))],
+             { line = 21
+               column = 4 }), { line = 20
+                                column = 4 })], { line = 7
+                                                  column = 6 });
+   Classdec
+     ("B", "A",
+      [Methoddec
+         (TypO "D", "f", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 3, None, { line = 31
+                                                        column = 12 })], None,
+                       { line = 31
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("D", None, { line = 32
+                                            column = 11 })), { line = 32
+                                                               column = 11 }))],
+             { line = 31
+               column = 4 }), { line = 30
+                                column = 4 });
+       Methoddec
+         (TypO "C", "g", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 4, None, { line = 37
+                                                        column = 12 })], None,
+                       { line = 37
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 38
+                                            column = 11 })), { line = 38
+                                                               column = 11 }))],
+             { line = 37
+               column = 4 }), { line = 36
+                                column = 4 });
+       Methoddec
+         (TypO "D", "g", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 5, None, { line = 43
+                                                        column = 12 })], None,
+                       { line = 43
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("D", None, { line = 44
+                                            column = 11 })), { line = 44
+                                                               column = 11 }))],
+             { line = 43
+               column = 4 }), { line = 42
+                                column = 4 });
+       Methoddec
+         (TypO "C", "superf", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 7, None, { line = 49
+                                                      column = 10 })], None,
+                       { line = 49
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 50
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("c", None, { line = 50
+                                                              column = 19 }))],
+                          None, { line = 50
+                                  column = 11 })), { line = 50
+                                                     column = 11 }))],
+             { line = 49
+               column = 4 }), { line = 48
+                                column = 4 });
+       Methoddec
+         (TypO "C", "superf", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 8, None, { line = 55
+                                                      column = 10 })], None,
+                       { line = 55
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 56
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("d", None, { line = 56
+                                                              column = 19 }))],
+                          None, { line = 56
+                                  column = 11 })), { line = 56
+                                                     column = 11 }))],
+             { line = 55
+               column = 4 }), { line = 54
+                                column = 4 });
+       Methoddec
+         (TypB, "superf", [(TypB, "x")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 9, None, { line = 61
+                                                      column = 10 })], None,
+                       { line = 61
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 62
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("x", None, { line = 62
+                                                              column = 19 }))],
+                          None, { line = 62
+                                  column = 11 })), { line = 62
+                                                     column = 11 }))],
+             { line = 61
+               column = 4 }), { line = 60
+                                column = 10 })], { line = 26
+                                                   column = 6 });
+   Classdec
+     ("Main", "Object",
+      [Methoddec
+         (TypV, "main", [],
+          Block
+            ([Dec (TypO "A", "a", { line = 69
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("a", None, { line = 69
+                                            column = 6 }),
+                       New ("A", None, { line = 69
+                                         column = 10 }), { line = 69
+                                                           column = 10 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("a", None, { line = 70
+                                                    column = 4 })), "f", None,
+                       [New ("C", None, { line = 70
+                                          column = 8 })], None, { line = 70
+                                                                  column = 4 })));
+              Dec (TypO "B", "b", { line = 71
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("b", None, { line = 71
+                                            column = 6 }),
+                       New ("B", None, { line = 71
+                                         column = 10 }), { line = 71
+                                                           column = 10 })));
+              Dec (TypO "D", "d", { line = 72
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("d", None, { line = 72
+                                            column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 72
+                                                       column = 10 })), "f",
+                          None, [New ("D", None, { line = 72
+                                                   column = 14 })], None,
+                          { line = 72
+                            column = 10 }), { line = 72
+                                              column = 10 })));
+              Dec (TypO "C", "c", { line = 73
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c", None, { line = 73
+                                            column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 73
+                                                       column = 10 })), "f",
+                          None, [New ("C", None, { line = 73
+                                                   column = 14 })], None,
+                          { line = 73
+                            column = 10 }), { line = 73
+                                              column = 10 })));
+              Dec (TypO "C", "c2", { line = 74
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c2", None, { line = 74
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 74
+                                                       column = 11 })), "g",
+                          None, [New ("C", None, { line = 74
+                                                   column = 15 })], None,
+                          { line = 74
+                            column = 11 }), { line = 74
+                                              column = 11 })));
+              Dec (TypO "D", "d2", { line = 75
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("d2", None, { line = 75
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 75
+                                                       column = 11 })), "g",
+                          None, [New ("D", None, { line = 75
+                                                   column = 15 })], None,
+                          { line = 75
+                            column = 11 }), { line = 75
+                                              column = 11 })));
+              Dec (TypO "C", "c3", { line = 76
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c3", None, { line = 76
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 76
+                                                       column = 11 })), "g",
+                          None, [New ("D", None, { line = 76
+                                                   column = 15 })], None,
+                          { line = 76
+                            column = 11 }), { line = 76
+                                              column = 11 })));
+              Dec (TypO "A", "ba", { line = 79
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("ba", None, { line = 79
+                                             column = 6 }),
+                       New ("B", None, { line = 79
+                                         column = 11 }), { line = 79
+                                                           column = 11 })));
+              Dec (TypO "C", "c4", { line = 80
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c4", None, { line = 80
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 80
+                                                        column = 11 })), "f",
+                          None, [New ("D", None, { line = 80
+                                                   column = 16 })], None,
+                          { line = 80
+                            column = 11 }), { line = 80
+                                              column = 11 })));
+              Dec (TypO "C", "c5", { line = 81
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c5", None, { line = 81
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 81
+                                                        column = 11 })), "f",
+                          None, [New ("C", None, { line = 81
+                                                   column = 16 })], None,
+                          { line = 81
+                            column = 11 }), { line = 81
+                                              column = 11 })));
+              Dec (TypO "C", "c6", { line = 82
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c6", None, { line = 82
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 82
+                                                        column = 11 })), "g",
+                          None, [New ("C", None, { line = 82
+                                                   column = 16 })], None,
+                          { line = 82
+                            column = 11 }), { line = 82
+                                              column = 11 })));
+              Dec (TypO "C", "c7", { line = 84
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c7", None, { line = 84
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 84
+                                                        column = 11 })), "g",
+                          None, [New ("D", None, { line = 84
+                                                   column = 16 })], None,
+                          { line = 84
+                            column = 11 }), { line = 84
+                                              column = 11 })));
+              Dec (TypO "Object", "o", { line = 88
+                                         column = 11 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("o", None, { line = 88
+                                            column = 11 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 88
+                                                        column = 15 })), "g",
+                          None, [New ("D", None, { line = 88
+                                                   column = 20 })], None,
+                          { line = 88
+                            column = 15 }), { line = 88
+                                              column = 15 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("println",
+                       [Call
+                          (Access (AccVar ("b", None, { line = 90
+                                                        column = 12 })), "f",
+                           None, [Cst (CstB true, None, { line = 90
+                                                          column = 16 })], None,
+                           { line = 90
+                             column = 12 })], None, { line = 90
+                                                      column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("b", None, { line = 91
+                                                    column = 4 })), "superf",
+                       None, [New ("C", None, { line = 91
+                                                column = 13 })], None,
+                       { line = 91
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("b", None, { line = 92
+                                                    column = 4 })), "superf",
+                       None, [New ("D", None, { line = 92
+                                                column = 13 })], None,
+                       { line = 92
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("print",
+                       [Call
+                          (Access (AccVar ("b", None, { line = 93
+                                                        column = 10 })),
+                           "superf", None,
+                           [Cst (CstB false, None, { line = 93
+                                                     column = 19 })], None,
+                           { line = 93
+                             column = 10 })], None, { line = 93
+                                                      column = 4 })))],
+             { line = 69
+               column = 4 }), { line = 68
+                                column = 7 })], { line = 67
+                                                  column = 6 })]
+
+DEBUG Program AST after Return and Reachability Analysis: Program
+  [Classdec ("C", "Object", [], { line = 4
+                                  column = 6 });
+   Classdec ("D", "C", [], { line = 5
+                             column = 6 });
+   Classdec
+     ("A", "Object",
+      [Methoddec
+         (TypO "C", "f", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 1, None, { line = 9
+                                                        column = 12 })], None,
+                       { line = 9
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 10
+                                            column = 11 })), { line = 10
+                                                               column = 11 }))],
+             { line = 9
+               column = 4 }), { line = 8
+                                column = 4 });
+       Methoddec
+         (TypB, "f", [(TypB, "x")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 6, None, { line = 16
+                                                      column = 10 })], None,
+                       { line = 16
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (Access (AccVar ("x", None, { line = 17
+                                                       column = 11 }))),
+                    { line = 17
+                      column = 11 }))], { line = 16
+                                          column = 4 }), { line = 15
+                                                           column = 10 });
+       Methoddec
+         (TypO "C", "g", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 2, None, { line = 21
+                                                        column = 12 })], None,
+                       { line = 21
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 22
+                                            column = 11 })), { line = 22
+                                                               column = 11 }))],
+             { line = 21
+               column = 4 }), { line = 20
+                                column = 4 })], { line = 7
+                                                  column = 6 });
+   Classdec
+     ("B", "A",
+      [Methoddec
+         (TypO "D", "f", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 3, None, { line = 31
+                                                        column = 12 })], None,
+                       { line = 31
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("D", None, { line = 32
+                                            column = 11 })), { line = 32
+                                                               column = 11 }))],
+             { line = 31
+               column = 4 }), { line = 30
+                                column = 4 });
+       Methoddec
+         (TypO "C", "g", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 4, None, { line = 37
+                                                        column = 12 })], None,
+                       { line = 37
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("C", None, { line = 38
+                                            column = 11 })), { line = 38
+                                                               column = 11 }))],
+             { line = 37
+               column = 4 }), { line = 36
+                                column = 4 });
+       Methoddec
+         (TypO "D", "g", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("println", [Cst (CstI 5, None, { line = 43
+                                                        column = 12 })], None,
+                       { line = 43
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some (New ("D", None, { line = 44
+                                            column = 11 })), { line = 44
+                                                               column = 11 }))],
+             { line = 43
+               column = 4 }), { line = 42
+                                column = 4 });
+       Methoddec
+         (TypO "C", "superf", [(TypO "C", "c")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 7, None, { line = 49
+                                                      column = 10 })], None,
+                       { line = 49
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 50
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("c", None, { line = 50
+                                                              column = 19 }))],
+                          None, { line = 50
+                                  column = 11 })), { line = 50
+                                                     column = 11 }))],
+             { line = 49
+               column = 4 }), { line = 48
+                                column = 4 });
+       Methoddec
+         (TypO "C", "superf", [(TypO "D", "d")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 8, None, { line = 55
+                                                      column = 10 })], None,
+                       { line = 55
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 56
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("d", None, { line = 56
+                                                              column = 19 }))],
+                          None, { line = 56
+                                  column = 11 })), { line = 56
+                                                     column = 11 }))],
+             { line = 55
+               column = 4 }), { line = 54
+                                column = 4 });
+       Methoddec
+         (TypB, "superf", [(TypB, "x")],
+          Block
+            ([Stmt
+                (Expr
+                   (PrimC
+                      ("print", [Cst (CstI 9, None, { line = 61
+                                                      column = 10 })], None,
+                       { line = 61
+                         column = 4 })));
+              Stmt
+                (Return
+                   (Some
+                      (Call
+                         (Access (AccVar ("super", None, { line = 62
+                                                           column = 11 })), "f",
+                          None, [Access (AccVar ("x", None, { line = 62
+                                                              column = 19 }))],
+                          None, { line = 62
+                                  column = 11 })), { line = 62
+                                                     column = 11 }))],
+             { line = 61
+               column = 4 }), { line = 60
+                                column = 10 })], { line = 26
+                                                   column = 6 });
+   Classdec
+     ("Main", "Object",
+      [Methoddec
+         (TypV, "main", [],
+          Block
+            ([Dec (TypO "A", "a", { line = 69
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("a", None, { line = 69
+                                            column = 6 }),
+                       New ("A", None, { line = 69
+                                         column = 10 }), { line = 69
+                                                           column = 10 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("a", None, { line = 70
+                                                    column = 4 })), "f", None,
+                       [New ("C", None, { line = 70
+                                          column = 8 })], None, { line = 70
+                                                                  column = 4 })));
+              Dec (TypO "B", "b", { line = 71
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("b", None, { line = 71
+                                            column = 6 }),
+                       New ("B", None, { line = 71
+                                         column = 10 }), { line = 71
+                                                           column = 10 })));
+              Dec (TypO "D", "d", { line = 72
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("d", None, { line = 72
+                                            column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 72
+                                                       column = 10 })), "f",
+                          None, [New ("D", None, { line = 72
+                                                   column = 14 })], None,
+                          { line = 72
+                            column = 10 }), { line = 72
+                                              column = 10 })));
+              Dec (TypO "C", "c", { line = 73
+                                    column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c", None, { line = 73
+                                            column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 73
+                                                       column = 10 })), "f",
+                          None, [New ("C", None, { line = 73
+                                                   column = 14 })], None,
+                          { line = 73
+                            column = 10 }), { line = 73
+                                              column = 10 })));
+              Dec (TypO "C", "c2", { line = 74
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c2", None, { line = 74
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 74
+                                                       column = 11 })), "g",
+                          None, [New ("C", None, { line = 74
+                                                   column = 15 })], None,
+                          { line = 74
+                            column = 11 }), { line = 74
+                                              column = 11 })));
+              Dec (TypO "D", "d2", { line = 75
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("d2", None, { line = 75
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 75
+                                                       column = 11 })), "g",
+                          None, [New ("D", None, { line = 75
+                                                   column = 15 })], None,
+                          { line = 75
+                            column = 11 }), { line = 75
+                                              column = 11 })));
+              Dec (TypO "C", "c3", { line = 76
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c3", None, { line = 76
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("b", None, { line = 76
+                                                       column = 11 })), "g",
+                          None, [New ("D", None, { line = 76
+                                                   column = 15 })], None,
+                          { line = 76
+                            column = 11 }), { line = 76
+                                              column = 11 })));
+              Dec (TypO "A", "ba", { line = 79
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("ba", None, { line = 79
+                                             column = 6 }),
+                       New ("B", None, { line = 79
+                                         column = 11 }), { line = 79
+                                                           column = 11 })));
+              Dec (TypO "C", "c4", { line = 80
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c4", None, { line = 80
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 80
+                                                        column = 11 })), "f",
+                          None, [New ("D", None, { line = 80
+                                                   column = 16 })], None,
+                          { line = 80
+                            column = 11 }), { line = 80
+                                              column = 11 })));
+              Dec (TypO "C", "c5", { line = 81
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c5", None, { line = 81
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 81
+                                                        column = 11 })), "f",
+                          None, [New ("C", None, { line = 81
+                                                   column = 16 })], None,
+                          { line = 81
+                            column = 11 }), { line = 81
+                                              column = 11 })));
+              Dec (TypO "C", "c6", { line = 82
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c6", None, { line = 82
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 82
+                                                        column = 11 })), "g",
+                          None, [New ("C", None, { line = 82
+                                                   column = 16 })], None,
+                          { line = 82
+                            column = 11 }), { line = 82
+                                              column = 11 })));
+              Dec (TypO "C", "c7", { line = 84
+                                     column = 6 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("c7", None, { line = 84
+                                             column = 6 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 84
+                                                        column = 11 })), "g",
+                          None, [New ("D", None, { line = 84
+                                                   column = 16 })], None,
+                          { line = 84
+                            column = 11 }), { line = 84
+                                              column = 11 })));
+              Dec (TypO "Object", "o", { line = 88
+                                         column = 11 });
+              Stmt
+                (Expr
+                   (Assign
+                      (AccVar ("o", None, { line = 88
+                                            column = 11 }),
+                       Call
+                         (Access (AccVar ("ba", None, { line = 88
+                                                        column = 15 })), "g",
+                          None, [New ("D", None, { line = 88
+                                                   column = 20 })], None,
+                          { line = 88
+                            column = 15 }), { line = 88
+                                              column = 15 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("println",
+                       [Call
+                          (Access (AccVar ("b", None, { line = 90
+                                                        column = 12 })), "f",
+                           None, [Cst (CstB true, None, { line = 90
+                                                          column = 16 })], None,
+                           { line = 90
+                             column = 12 })], None, { line = 90
+                                                      column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("b", None, { line = 91
+                                                    column = 4 })), "superf",
+                       None, [New ("C", None, { line = 91
+                                                column = 13 })], None,
+                       { line = 91
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (Call
+                      (Access (AccVar ("b", None, { line = 92
+                                                    column = 4 })), "superf",
+                       None, [New ("D", None, { line = 92
+                                                column = 13 })], None,
+                       { line = 92
+                         column = 4 })));
+              Stmt
+                (Expr
+                   (PrimC
+                      ("print",
+                       [Call
+                          (Access (AccVar ("b", None, { line = 93
+                                                        column = 10 })),
+                           "superf", None,
+                           [Cst (CstB false, None, { line = 93
+                                                     column = 19 })], None,
+                           { line = 93
+                             column = 10 })], None, { line = 93
+                                                      column = 4 })));
+              Stmt (Return (None, { line = 0
+                                    column = 0 }))], { line = 69
+                                                       column = 4 }),
+          { line = 68
+            column = 7 })], { line = 67
+                              column = 6 })]
+
+DEBUG Class hierarchy value: 
+Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec ("C", "Object", [], { line = 4
+                                      column = 6 }),
+       [Hierarchy (Classdec ("D", "C", [], { line = 5
+                                             column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Methoddec
+             (TypO "C", "f", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 1, None, { line = 9
+                                                            column = 12 })],
+                           None, { line = 9
+                                   column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", None, { line = 10
+                                                column = 11 })), { line = 10
+                                                                   column = 11 }))],
+                 { line = 9
+                   column = 4 }), { line = 8
+                                    column = 4 });
+           Methoddec
+             (TypB, "f", [(TypB, "x")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("print", [Cst (CstI 6, None, { line = 16
+                                                          column = 10 })], None,
+                           { line = 16
+                             column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (Access (AccVar ("x", None, { line = 17
+                                                           column = 11 }))),
+                        { line = 17
+                          column = 11 }))], { line = 16
+                                              column = 4 }), { line = 15
+                                                               column = 10 });
+           Methoddec
+             (TypO "C", "g", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 2, None, { line = 21
+                                                            column = 12 })],
+                           None, { line = 21
+                                   column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", None, { line = 22
+                                                column = 11 })), { line = 22
+                                                                   column = 11 }))],
+                 { line = 21
+                   column = 4 }), { line = 20
+                                    column = 4 })], { line = 7
+                                                      column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("B", "A",
+              [Methoddec
+                 (TypO "D", "f", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println", [Cst (CstI 3, None, { line = 31
+                                                                column = 12 })],
+                               None, { line = 31
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", None, { line = 32
+                                                    column = 11 })),
+                            { line = 32
+                              column = 11 }))], { line = 31
+                                                  column = 4 }), { line = 30
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "g", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println", [Cst (CstI 4, None, { line = 37
+                                                                column = 12 })],
+                               None, { line = 37
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("C", None, { line = 38
+                                                    column = 11 })),
+                            { line = 38
+                              column = 11 }))], { line = 37
+                                                  column = 4 }), { line = 36
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "D", "g", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println", [Cst (CstI 5, None, { line = 43
+                                                                column = 12 })],
+                               None, { line = 43
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", None, { line = 44
+                                                    column = 11 })),
+                            { line = 44
+                              column = 11 }))], { line = 43
+                                                  column = 4 }), { line = 42
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print", [Cst (CstI 7, None, { line = 49
+                                                              column = 10 })],
+                               None, { line = 49
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar ("super", None, { line = 50
+                                                              column = 11 })),
+                                  "f", None,
+                                  [Access (AccVar ("c", None, { line = 50
+                                                                column = 19 }))],
+                                  None, { line = 50
+                                          column = 11 })), { line = 50
+                                                             column = 11 }))],
+                     { line = 49
+                       column = 4 }), { line = 48
+                                        column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print", [Cst (CstI 8, None, { line = 55
+                                                              column = 10 })],
+                               None, { line = 55
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar ("super", None, { line = 56
+                                                              column = 11 })),
+                                  "f", None,
+                                  [Access (AccVar ("d", None, { line = 56
+                                                                column = 19 }))],
+                                  None, { line = 56
+                                          column = 11 })), { line = 56
+                                                             column = 11 }))],
+                     { line = 55
+                       column = 4 }), { line = 54
+                                        column = 4 });
+               Methoddec
+                 (TypB, "superf", [(TypB, "x")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print", [Cst (CstI 9, None, { line = 61
+                                                              column = 10 })],
+                               None, { line = 61
+                                       column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar ("super", None, { line = 62
+                                                              column = 11 })),
+                                  "f", None,
+                                  [Access (AccVar ("x", None, { line = 62
+                                                                column = 19 }))],
+                                  None, { line = 62
+                                          column = 11 })), { line = 62
+                                                             column = 11 }))],
+                     { line = 61
+                       column = 4 }), { line = 60
+                                        column = 10 })], { line = 26
+                                                           column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("Main", "Object",
+          [Methoddec
+             (TypV, "main", [],
+              Block
+                ([Dec (TypO "A", "a", { line = 69
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("a", None, { line = 69
+                                                column = 6 }),
+                           New ("A", None, { line = 69
+                                             column = 10 }), { line = 69
+                                                               column = 10 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access (AccVar ("a", None, { line = 70
+                                                        column = 4 })), "f",
+                           None, [New ("C", None, { line = 70
+                                                    column = 8 })], None,
+                           { line = 70
+                             column = 4 })));
+                  Dec (TypO "B", "b", { line = 71
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("b", None, { line = 71
+                                                column = 6 }),
+                           New ("B", None, { line = 71
+                                             column = 10 }), { line = 71
+                                                               column = 10 })));
+                  Dec (TypO "D", "d", { line = 72
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d", None, { line = 72
+                                                column = 6 }),
+                           Call
+                             (Access (AccVar ("b", None, { line = 72
+                                                           column = 10 })), "f",
+                              None, [New ("D", None, { line = 72
+                                                       column = 14 })], None,
+                              { line = 72
+                                column = 10 }), { line = 72
+                                                  column = 10 })));
+                  Dec (TypO "C", "c", { line = 73
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c", None, { line = 73
+                                                column = 6 }),
+                           Call
+                             (Access (AccVar ("b", None, { line = 73
+                                                           column = 10 })), "f",
+                              None, [New ("C", None, { line = 73
+                                                       column = 14 })], None,
+                              { line = 73
+                                column = 10 }), { line = 73
+                                                  column = 10 })));
+                  Dec (TypO "C", "c2", { line = 74
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c2", None, { line = 74
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("b", None, { line = 74
+                                                           column = 11 })), "g",
+                              None, [New ("C", None, { line = 74
+                                                       column = 15 })], None,
+                              { line = 74
+                                column = 11 }), { line = 74
+                                                  column = 11 })));
+                  Dec (TypO "D", "d2", { line = 75
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d2", None, { line = 75
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("b", None, { line = 75
+                                                           column = 11 })), "g",
+                              None, [New ("D", None, { line = 75
+                                                       column = 15 })], None,
+                              { line = 75
+                                column = 11 }), { line = 75
+                                                  column = 11 })));
+                  Dec (TypO "C", "c3", { line = 76
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c3", None, { line = 76
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("b", None, { line = 76
+                                                           column = 11 })), "g",
+                              None, [New ("D", None, { line = 76
+                                                       column = 15 })], None,
+                              { line = 76
+                                column = 11 }), { line = 76
+                                                  column = 11 })));
+                  Dec (TypO "A", "ba", { line = 79
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("ba", None, { line = 79
+                                                 column = 6 }),
+                           New ("B", None, { line = 79
+                                             column = 11 }), { line = 79
+                                                               column = 11 })));
+                  Dec (TypO "C", "c4", { line = 80
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c4", None, { line = 80
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("ba", None, { line = 80
+                                                            column = 11 })), "f",
+                              None, [New ("D", None, { line = 80
+                                                       column = 16 })], None,
+                              { line = 80
+                                column = 11 }), { line = 80
+                                                  column = 11 })));
+                  Dec (TypO "C", "c5", { line = 81
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c5", None, { line = 81
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("ba", None, { line = 81
+                                                            column = 11 })), "f",
+                              None, [New ("C", None, { line = 81
+                                                       column = 16 })], None,
+                              { line = 81
+                                column = 11 }), { line = 81
+                                                  column = 11 })));
+                  Dec (TypO "C", "c6", { line = 82
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c6", None, { line = 82
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("ba", None, { line = 82
+                                                            column = 11 })), "g",
+                              None, [New ("C", None, { line = 82
+                                                       column = 16 })], None,
+                              { line = 82
+                                column = 11 }), { line = 82
+                                                  column = 11 })));
+                  Dec (TypO "C", "c7", { line = 84
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c7", None, { line = 84
+                                                 column = 6 }),
+                           Call
+                             (Access (AccVar ("ba", None, { line = 84
+                                                            column = 11 })), "g",
+                              None, [New ("D", None, { line = 84
+                                                       column = 16 })], None,
+                              { line = 84
+                                column = 11 }), { line = 84
+                                                  column = 11 })));
+                  Dec (TypO "Object", "o", { line = 88
+                                             column = 11 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("o", None, { line = 88
+                                                column = 11 }),
+                           Call
+                             (Access (AccVar ("ba", None, { line = 88
+                                                            column = 15 })), "g",
+                              None, [New ("D", None, { line = 88
+                                                       column = 20 })], None,
+                              { line = 88
+                                column = 15 }), { line = 88
+                                                  column = 15 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Call
+                              (Access (AccVar ("b", None, { line = 90
+                                                            column = 12 })), "f",
+                               None, [Cst (CstB true, None, { line = 90
+                                                              column = 16 })],
+                               None, { line = 90
+                                       column = 12 })], None, { line = 90
+                                                                column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access (AccVar ("b", None, { line = 91
+                                                        column = 4 })), "superf",
+                           None, [New ("C", None, { line = 91
+                                                    column = 13 })], None,
+                           { line = 91
+                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access (AccVar ("b", None, { line = 92
+                                                        column = 4 })), "superf",
+                           None, [New ("D", None, { line = 92
+                                                    column = 13 })], None,
+                           { line = 92
+                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("print",
+                           [Call
+                              (Access (AccVar ("b", None, { line = 93
+                                                            column = 10 })),
+                               "superf", None,
+                               [Cst (CstB false, None, { line = 93
+                                                         column = 19 })], None,
+                               { line = 93
+                                 column = 10 })], None, { line = 93
+                                                          column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 69
+                                                           column = 4 }),
+              { line = 68
+                column = 7 })], { line = 67
+                                  column = 6 }), [])])
+
+
+DEBUG Program AST with types as class hierarchy: 
+Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec ("C", "Object", [], { line = 4
+                                      column = 6 }),
+       [Hierarchy (Classdec ("D", "C", [], { line = 5
+                                             column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Methoddec
+             (TypO "C", "f", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 1, Some TypI, { line = 9
+                                                                 column = 12 })],
+                           Some TypI, { line = 9
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", Some (TypO "C"), { line = 10
+                                                           column = 11 })),
+                        { line = 10
+                          column = 11 }))], { line = 9
+                                              column = 4 }), { line = 8
+                                                               column = 4 });
+           Methoddec
+             (TypB, "f", [(TypB, "x")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("print", [Cst (CstI 6, Some TypI, { line = 16
+                                                               column = 10 })],
+                           Some TypI, { line = 16
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (Access (AccVar ("x", Some TypB, { line = 17
+                                                                column = 11 }))),
+                        { line = 17
+                          column = 11 }))], { line = 16
+                                              column = 4 }), { line = 15
+                                                               column = 10 });
+           Methoddec
+             (TypO "C", "g", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 2, Some TypI, { line = 21
+                                                                 column = 12 })],
+                           Some TypI, { line = 21
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", Some (TypO "C"), { line = 22
+                                                           column = 11 })),
+                        { line = 22
+                          column = 11 }))], { line = 21
+                                              column = 4 }), { line = 20
+                                                               column = 4 })],
+          { line = 7
+            column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("B", "A",
+              [Methoddec
+                 (TypO "D", "f", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 3, Some TypI, { line = 31
+                                                          column = 12 })],
+                               Some TypI, { line = 31
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", Some (TypO "D"), { line = 32
+                                                               column = 11 })),
+                            { line = 32
+                              column = 11 }))], { line = 31
+                                                  column = 4 }), { line = 30
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "g", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 4, Some TypI, { line = 37
+                                                          column = 12 })],
+                               Some TypI, { line = 37
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("C", Some (TypO "C"), { line = 38
+                                                               column = 11 })),
+                            { line = 38
+                              column = 11 }))], { line = 37
+                                                  column = 4 }), { line = 36
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "D", "g", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 5, Some TypI, { line = 43
+                                                          column = 12 })],
+                               Some TypI, { line = 43
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", Some (TypO "D"), { line = 44
+                                                               column = 11 })),
+                            { line = 44
+                              column = 11 }))], { line = 43
+                                                  column = 4 }), { line = 42
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 7, Some TypI, { line = 49
+                                                          column = 10 })],
+                               Some TypI, { line = 49
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 50
+                                          column = 11 })), "f",
+                                  Some ("f", [TypO "C"]),
+                                  [Access
+                                     (AccVar
+                                        ("c", Some (TypO "C"), { line = 50
+                                                                 column = 19 }))],
+                                  Some (TypO "C"), { line = 50
+                                                     column = 11 })),
+                            { line = 50
+                              column = 11 }))], { line = 49
+                                                  column = 4 }), { line = 48
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 8, Some TypI, { line = 55
+                                                          column = 10 })],
+                               Some TypI, { line = 55
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 56
+                                          column = 11 })), "f",
+                                  Some ("f", [TypO "C"]),
+                                  [Access
+                                     (AccVar
+                                        ("d", Some (TypO "D"), { line = 56
+                                                                 column = 19 }))],
+                                  Some (TypO "C"), { line = 56
+                                                     column = 11 })),
+                            { line = 56
+                              column = 11 }))], { line = 55
+                                                  column = 4 }), { line = 54
+                                                                   column = 4 });
+               Methoddec
+                 (TypB, "superf", [(TypB, "x")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 9, Some TypI, { line = 61
+                                                          column = 10 })],
+                               Some TypI, { line = 61
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 62
+                                          column = 11 })), "f",
+                                  Some ("f", [TypB]),
+                                  [Access
+                                     (AccVar ("x", Some TypB, { line = 62
+                                                                column = 19 }))],
+                                  Some TypB, { line = 62
+                                               column = 11 })), { line = 62
+                                                                  column = 11 }))],
+                     { line = 61
+                       column = 4 }), { line = 60
+                                        column = 10 })], { line = 26
+                                                           column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("Main", "Object",
+          [Methoddec
+             (TypV, "main", [],
+              Block
+                ([Dec (TypO "A", "a", { line = 69
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("a", Some (TypO "A"), { line = 69
+                                                           column = 6 }),
+                           New ("A", Some (TypO "A"), { line = 69
+                                                        column = 10 }),
+                           { line = 69
+                             column = 10 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("a", Some (TypO "A"), { line = 70
+                                                              column = 4 })),
+                           "f", Some ("f", [TypO "C"]),
+                           [New ("C", Some (TypO "C"), { line = 70
+                                                         column = 8 })],
+                           Some (TypO "C"), { line = 70
+                                              column = 4 })));
+                  Dec (TypO "B", "b", { line = 71
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("b", Some (TypO "B"), { line = 71
+                                                           column = 6 }),
+                           New ("B", Some (TypO "B"), { line = 71
+                                                        column = 10 }),
+                           { line = 71
+                             column = 10 })));
+                  Dec (TypO "D", "d", { line = 72
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d", Some (TypO "D"), { line = 72
+                                                           column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 72
+                                                                 column = 10 })),
+                              "f", Some ("f", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 72
+                                                            column = 14 })],
+                              Some (TypO "D"), { line = 72
+                                                 column = 10 }), { line = 72
+                                                                   column = 10 })));
+                  Dec (TypO "C", "c", { line = 73
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c", Some (TypO "C"), { line = 73
+                                                           column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 73
+                                                                 column = 10 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 73
+                                                            column = 14 })],
+                              Some (TypO "C"), { line = 73
+                                                 column = 10 }), { line = 73
+                                                                   column = 10 })));
+                  Dec (TypO "C", "c2", { line = 74
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c2", Some (TypO "C"), { line = 74
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 74
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 74
+                                                            column = 15 })],
+                              Some (TypO "C"), { line = 74
+                                                 column = 11 }), { line = 74
+                                                                   column = 11 })));
+                  Dec (TypO "D", "d2", { line = 75
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d2", Some (TypO "D"), { line = 75
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 75
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 75
+                                                            column = 15 })],
+                              Some (TypO "D"), { line = 75
+                                                 column = 11 }), { line = 75
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c3", { line = 76
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c3", Some (TypO "C"), { line = 76
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 76
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 76
+                                                            column = 15 })],
+                              Some (TypO "D"), { line = 76
+                                                 column = 11 }), { line = 76
+                                                                   column = 11 })));
+                  Dec (TypO "A", "ba", { line = 79
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("ba", Some (TypO "A"), { line = 79
+                                                            column = 6 }),
+                           New ("B", Some (TypO "B"), { line = 79
+                                                        column = 11 }),
+                           { line = 79
+                             column = 11 })));
+                  Dec (TypO "C", "c4", { line = 80
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c4", Some (TypO "C"), { line = 80
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 80
+                                                                  column = 11 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 80
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 80
+                                                 column = 11 }), { line = 80
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c5", { line = 81
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c5", Some (TypO "C"), { line = 81
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 81
+                                                                  column = 11 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 81
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 81
+                                                 column = 11 }), { line = 81
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c6", { line = 82
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c6", Some (TypO "C"), { line = 82
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 82
+                                                                  column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 82
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 82
+                                                 column = 11 }), { line = 82
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c7", { line = 84
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c7", Some (TypO "C"), { line = 84
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 84
+                                                                  column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 84
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 84
+                                                 column = 11 }), { line = 84
+                                                                   column = 11 })));
+                  Dec (TypO "Object", "o", { line = 88
+                                             column = 11 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("o", Some (TypO "Object"), { line = 88
+                                                                column = 11 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 88
+                                                                  column = 15 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 88
+                                                            column = 20 })],
+                              Some (TypO "C"), { line = 88
+                                                 column = 15 }), { line = 88
+                                                                   column = 15 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Call
+                              (Access
+                                 (AccVar ("b", Some (TypO "B"), { line = 90
+                                                                  column = 12 })),
+                               "f", Some ("f", [TypB]),
+                               [Cst (CstB true, Some TypB, { line = 90
+                                                             column = 16 })],
+                               Some TypB, { line = 90
+                                            column = 12 })], Some TypB,
+                           { line = 90
+                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("b", Some (TypO "B"), { line = 91
+                                                              column = 4 })),
+                           "superf", Some ("superf", [TypO "C"]),
+                           [New ("C", Some (TypO "C"), { line = 91
+                                                         column = 13 })],
+                           Some (TypO "C"), { line = 91
+                                              column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("b", Some (TypO "B"), { line = 92
+                                                              column = 4 })),
+                           "superf", Some ("superf", [TypO "D"]),
+                           [New ("D", Some (TypO "D"), { line = 92
+                                                         column = 13 })],
+                           Some (TypO "C"), { line = 92
+                                              column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("print",
+                           [Call
+                              (Access
+                                 (AccVar ("b", Some (TypO "B"), { line = 93
+                                                                  column = 10 })),
+                               "superf", Some ("superf", [TypB]),
+                               [Cst (CstB false, Some TypB, { line = 93
+                                                              column = 19 })],
+                               Some TypB, { line = 93
+                                            column = 10 })], Some TypB,
+                           { line = 93
+                             column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 69
+                                                           column = 4 }),
+              { line = 68
+                column = 7 })], { line = 67
+                                  column = 6 }), [])])
+
+
+DEBUG Program AST after A-normalization for GC: Hierarchy
+  (Classdec ("Object", "", [], { line = 0
+                                 column = 0 }),
+   [Hierarchy
+      (Classdec ("C", "Object", [], { line = 4
+                                      column = 6 }),
+       [Hierarchy (Classdec ("D", "C", [], { line = 5
+                                             column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("A", "Object",
+          [Methoddec
+             (TypO "C", "f", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 1, Some TypI, { line = 9
+                                                                 column = 12 })],
+                           Some TypI, { line = 9
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", Some (TypO "C"), { line = 10
+                                                           column = 11 })),
+                        { line = 10
+                          column = 11 }))], { line = 9
+                                              column = 4 }), { line = 8
+                                                               column = 4 });
+           Methoddec
+             (TypB, "f", [(TypB, "x")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("print", [Cst (CstI 6, Some TypI, { line = 16
+                                                               column = 10 })],
+                           Some TypI, { line = 16
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (Access (AccVar ("x", Some TypB, { line = 17
+                                                                column = 11 }))),
+                        { line = 17
+                          column = 11 }))], { line = 16
+                                              column = 4 }), { line = 15
+                                                               column = 10 });
+           Methoddec
+             (TypO "C", "g", [(TypO "C", "c")],
+              Block
+                ([Stmt
+                    (Expr
+                       (PrimC
+                          ("println", [Cst (CstI 2, Some TypI, { line = 21
+                                                                 column = 12 })],
+                           Some TypI, { line = 21
+                                        column = 4 })));
+                  Stmt
+                    (Return
+                       (Some (New ("C", Some (TypO "C"), { line = 22
+                                                           column = 11 })),
+                        { line = 22
+                          column = 11 }))], { line = 21
+                                              column = 4 }), { line = 20
+                                                               column = 4 })],
+          { line = 7
+            column = 6 }),
+       [Hierarchy
+          (Classdec
+             ("B", "A",
+              [Methoddec
+                 (TypO "D", "f", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 3, Some TypI, { line = 31
+                                                          column = 12 })],
+                               Some TypI, { line = 31
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", Some (TypO "D"), { line = 32
+                                                               column = 11 })),
+                            { line = 32
+                              column = 11 }))], { line = 31
+                                                  column = 4 }), { line = 30
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "g", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 4, Some TypI, { line = 37
+                                                          column = 12 })],
+                               Some TypI, { line = 37
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("C", Some (TypO "C"), { line = 38
+                                                               column = 11 })),
+                            { line = 38
+                              column = 11 }))], { line = 37
+                                                  column = 4 }), { line = 36
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "D", "g", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("println",
+                               [Cst (CstI 5, Some TypI, { line = 43
+                                                          column = 12 })],
+                               Some TypI, { line = 43
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some (New ("D", Some (TypO "D"), { line = 44
+                                                               column = 11 })),
+                            { line = 44
+                              column = 11 }))], { line = 43
+                                                  column = 4 }), { line = 42
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "C", "c")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 7, Some TypI, { line = 49
+                                                          column = 10 })],
+                               Some TypI, { line = 49
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 50
+                                          column = 11 })), "f",
+                                  Some ("f", [TypO "C"]),
+                                  [Access
+                                     (AccVar
+                                        ("c", Some (TypO "C"), { line = 50
+                                                                 column = 19 }))],
+                                  Some (TypO "C"), { line = 50
+                                                     column = 11 })),
+                            { line = 50
+                              column = 11 }))], { line = 49
+                                                  column = 4 }), { line = 48
+                                                                   column = 4 });
+               Methoddec
+                 (TypO "C", "superf", [(TypO "D", "d")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 8, Some TypI, { line = 55
+                                                          column = 10 })],
+                               Some TypI, { line = 55
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 56
+                                          column = 11 })), "f",
+                                  Some ("f", [TypO "C"]),
+                                  [Access
+                                     (AccVar
+                                        ("d", Some (TypO "D"), { line = 56
+                                                                 column = 19 }))],
+                                  Some (TypO "C"), { line = 56
+                                                     column = 11 })),
+                            { line = 56
+                              column = 11 }))], { line = 55
+                                                  column = 4 }), { line = 54
+                                                                   column = 4 });
+               Methoddec
+                 (TypB, "superf", [(TypB, "x")],
+                  Block
+                    ([Stmt
+                        (Expr
+                           (PrimC
+                              ("print",
+                               [Cst (CstI 9, Some TypI, { line = 61
+                                                          column = 10 })],
+                               Some TypI, { line = 61
+                                            column = 4 })));
+                      Stmt
+                        (Return
+                           (Some
+                              (Call
+                                 (Access
+                                    (AccVar
+                                       ("super", Some (TypO "A"),
+                                        { line = 62
+                                          column = 11 })), "f",
+                                  Some ("f", [TypB]),
+                                  [Access
+                                     (AccVar ("x", Some TypB, { line = 62
+                                                                column = 19 }))],
+                                  Some TypB, { line = 62
+                                               column = 11 })), { line = 62
+                                                                  column = 11 }))],
+                     { line = 61
+                       column = 4 }), { line = 60
+                                        column = 10 })], { line = 26
+                                                           column = 6 }), [])]);
+    Hierarchy
+      (Classdec
+         ("Main", "Object",
+          [Methoddec
+             (TypV, "main", [],
+              Block
+                ([Dec (TypO "A", "a", { line = 69
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("a", Some (TypO "A"), { line = 69
+                                                           column = 6 }),
+                           New ("A", Some (TypO "A"), { line = 69
+                                                        column = 10 }),
+                           { line = 69
+                             column = 10 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("a", Some (TypO "A"), { line = 70
+                                                              column = 4 })),
+                           "f", Some ("f", [TypO "C"]),
+                           [New ("C", Some (TypO "C"), { line = 70
+                                                         column = 8 })],
+                           Some (TypO "C"), { line = 70
+                                              column = 4 })));
+                  Dec (TypO "B", "b", { line = 71
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("b", Some (TypO "B"), { line = 71
+                                                           column = 6 }),
+                           New ("B", Some (TypO "B"), { line = 71
+                                                        column = 10 }),
+                           { line = 71
+                             column = 10 })));
+                  Dec (TypO "D", "d", { line = 72
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d", Some (TypO "D"), { line = 72
+                                                           column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 72
+                                                                 column = 10 })),
+                              "f", Some ("f", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 72
+                                                            column = 14 })],
+                              Some (TypO "D"), { line = 72
+                                                 column = 10 }), { line = 72
+                                                                   column = 10 })));
+                  Dec (TypO "C", "c", { line = 73
+                                        column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c", Some (TypO "C"), { line = 73
+                                                           column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 73
+                                                                 column = 10 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 73
+                                                            column = 14 })],
+                              Some (TypO "C"), { line = 73
+                                                 column = 10 }), { line = 73
+                                                                   column = 10 })));
+                  Dec (TypO "C", "c2", { line = 74
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c2", Some (TypO "C"), { line = 74
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 74
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 74
+                                                            column = 15 })],
+                              Some (TypO "C"), { line = 74
+                                                 column = 11 }), { line = 74
+                                                                   column = 11 })));
+                  Dec (TypO "D", "d2", { line = 75
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("d2", Some (TypO "D"), { line = 75
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 75
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 75
+                                                            column = 15 })],
+                              Some (TypO "D"), { line = 75
+                                                 column = 11 }), { line = 75
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c3", { line = 76
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c3", Some (TypO "C"), { line = 76
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("b", Some (TypO "B"), { line = 76
+                                                                 column = 11 })),
+                              "g", Some ("g", [TypO "D"]),
+                              [New ("D", Some (TypO "D"), { line = 76
+                                                            column = 15 })],
+                              Some (TypO "D"), { line = 76
+                                                 column = 11 }), { line = 76
+                                                                   column = 11 })));
+                  Dec (TypO "A", "ba", { line = 79
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("ba", Some (TypO "A"), { line = 79
+                                                            column = 6 }),
+                           New ("B", Some (TypO "B"), { line = 79
+                                                        column = 11 }),
+                           { line = 79
+                             column = 11 })));
+                  Dec (TypO "C", "c4", { line = 80
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c4", Some (TypO "C"), { line = 80
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 80
+                                                                  column = 11 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 80
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 80
+                                                 column = 11 }), { line = 80
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c5", { line = 81
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c5", Some (TypO "C"), { line = 81
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 81
+                                                                  column = 11 })),
+                              "f", Some ("f", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 81
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 81
+                                                 column = 11 }), { line = 81
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c6", { line = 82
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c6", Some (TypO "C"), { line = 82
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 82
+                                                                  column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("C", Some (TypO "C"), { line = 82
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 82
+                                                 column = 11 }), { line = 82
+                                                                   column = 11 })));
+                  Dec (TypO "C", "c7", { line = 84
+                                         column = 6 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("c7", Some (TypO "C"), { line = 84
+                                                            column = 6 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 84
+                                                                  column = 11 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 84
+                                                            column = 16 })],
+                              Some (TypO "C"), { line = 84
+                                                 column = 11 }), { line = 84
+                                                                   column = 11 })));
+                  Dec (TypO "Object", "o", { line = 88
+                                             column = 11 });
+                  Stmt
+                    (Expr
+                       (Assign
+                          (AccVar ("o", Some (TypO "Object"), { line = 88
+                                                                column = 11 }),
+                           Call
+                             (Access
+                                (AccVar ("ba", Some (TypO "A"), { line = 88
+                                                                  column = 15 })),
+                              "g", Some ("g", [TypO "C"]),
+                              [New ("D", Some (TypO "D"), { line = 88
+                                                            column = 20 })],
+                              Some (TypO "C"), { line = 88
+                                                 column = 15 }), { line = 88
+                                                                   column = 15 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("println",
+                           [Call
+                              (Access
+                                 (AccVar ("b", Some (TypO "B"), { line = 90
+                                                                  column = 12 })),
+                               "f", Some ("f", [TypB]),
+                               [Cst (CstB true, Some TypB, { line = 90
+                                                             column = 16 })],
+                               Some TypB, { line = 90
+                                            column = 12 })], Some TypB,
+                           { line = 90
+                             column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("b", Some (TypO "B"), { line = 91
+                                                              column = 4 })),
+                           "superf", Some ("superf", [TypO "C"]),
+                           [New ("C", Some (TypO "C"), { line = 91
+                                                         column = 13 })],
+                           Some (TypO "C"), { line = 91
+                                              column = 4 })));
+                  Stmt
+                    (Expr
+                       (Call
+                          (Access
+                             (AccVar ("b", Some (TypO "B"), { line = 92
+                                                              column = 4 })),
+                           "superf", Some ("superf", [TypO "D"]),
+                           [New ("D", Some (TypO "D"), { line = 92
+                                                         column = 13 })],
+                           Some (TypO "C"), { line = 92
+                                              column = 4 })));
+                  Stmt
+                    (Expr
+                       (PrimC
+                          ("print",
+                           [Call
+                              (Access
+                                 (AccVar ("b", Some (TypO "B"), { line = 93
+                                                                  column = 10 })),
+                               "superf", Some ("superf", [TypB]),
+                               [Cst (CstB false, Some TypB, { line = 93
+                                                              column = 19 })],
+                               Some TypB, { line = 93
+                                            column = 10 })], Some TypB,
+                           { line = 93
+                             column = 4 })));
+                  Stmt (Return (None, { line = 0
+                                        column = 0 }))], { line = 69
+                                                           column = 4 }),
+              { line = 68
+                column = 7 })], { line = 67
+                                  column = 6 }), [])])
+
+DEBUG Main method with label L15_main found in class L16_class_Main with vTable index 0
+
+DEBUG Bytecode: 
+     0: PUSHLAB L16_class_Main
+     2: HEAPALLOC 4 1
+     5: HEAPCOPY 1
+     7: LDARGS 0
+     9: VCALL 1 0
+    12: STOP
+LABEL L16_class_Main
+    13: LabelAddr L15_main
+LABEL L15_main
+    14: NIL
+    15: GETBP
+    16: CSTI 1
+    18: ADD
+    19: STACKADDR
+    20: PUSHLAB L7_class_A
+    22: HEAPALLOC 4 1
+    25: HEAPCOPY 1
+    27: STD
+    28: INCSP -1
+    30: GETBP
+    31: CSTI 1
+    33: ADD
+    34: STACKADDR
+    35: LDD
+    36: PUSHLAB L2_class_C
+    38: HEAPALLOC 4 1
+    41: HEAPCOPY 1
+    43: VCALL 2 0
+    46: INCSP -1
+    48: NIL
+    49: GETBP
+    50: CSTI 2
+    52: ADD
+    53: STACKADDR
+    54: PUSHLAB L14_class_B
+    56: HEAPALLOC 4 1
+    59: HEAPCOPY 1
+    61: STD
+    62: INCSP -1
+    64: NIL
+    65: GETBP
+    66: CSTI 3
+    68: ADD
+    69: STACKADDR
+    70: GETBP
+    71: CSTI 2
+    73: ADD
+    74: STACKADDR
+    75: LDD
+    76: PUSHLAB L3_class_D
+    78: HEAPALLOC 4 1
+    81: HEAPCOPY 1
+    83: VCALL 2 3
+    86: STD
+    87: INCSP -1
+    89: NIL
+    90: GETBP
+    91: CSTI 4
+    93: ADD
+    94: STACKADDR
+    95: GETBP
+    96: CSTI 2
+    98: ADD
+    99: STACKADDR
+   100: LDD
+   101: PUSHLAB L2_class_C
+   103: HEAPALLOC 4 1
+   106: HEAPCOPY 1
+   108: VCALL 2 0
+   111: STD
+   112: INCSP -1
+   114: NIL
+   115: GETBP
+   116: CSTI 5
+   118: ADD
+   119: STACKADDR
+   120: GETBP
+   121: CSTI 2
+   123: ADD
+   124: STACKADDR
+   125: LDD
+   126: PUSHLAB L2_class_C
+   128: HEAPALLOC 4 1
+   131: HEAPCOPY 1
+   133: VCALL 2 2
+   136: STD
+   137: INCSP -1
+   139: NIL
+   140: GETBP
+   141: CSTI 6
+   143: ADD
+   144: STACKADDR
+   145: GETBP
+   146: CSTI 2
+   148: ADD
+   149: STACKADDR
+   150: LDD
+   151: PUSHLAB L3_class_D
+   153: HEAPALLOC 4 1
+   156: HEAPCOPY 1
+   158: VCALL 2 4
+   161: STD
+   162: INCSP -1
+   164: NIL
+   165: GETBP
+   166: CSTI 7
+   168: ADD
+   169: STACKADDR
+   170: GETBP
+   171: CSTI 2
+   173: ADD
+   174: STACKADDR
+   175: LDD
+   176: PUSHLAB L3_class_D
+   178: HEAPALLOC 4 1
+   181: HEAPCOPY 1
+   183: VCALL 2 4
+   186: STD
+   187: INCSP -1
+   189: NIL
+   190: GETBP
+   191: CSTI 8
+   193: ADD
+   194: STACKADDR
+   195: PUSHLAB L14_class_B
+   197: HEAPALLOC 4 1
+   200: HEAPCOPY 1
+   202: STD
+   203: INCSP -1
+   205: NIL
+   206: GETBP
+   207: CSTI 9
+   209: ADD
+   210: STACKADDR
+   211: GETBP
+   212: CSTI 8
+   214: ADD
+   215: STACKADDR
+   216: LDD
+   217: PUSHLAB L3_class_D
+   219: HEAPALLOC 4 1
+   222: HEAPCOPY 1
+   224: VCALL 2 0
+   227: STD
+   228: INCSP -1
+   230: NIL
+   231: GETBP
+   232: CSTI 10
+   234: ADD
+   235: STACKADDR
+   236: GETBP
+   237: CSTI 8
+   239: ADD
+   240: STACKADDR
+   241: LDD
+   242: PUSHLAB L2_class_C
+   244: HEAPALLOC 4 1
+   247: HEAPCOPY 1
+   249: VCALL 2 0
+   252: STD
+   253: INCSP -1
+   255: NIL
+   256: GETBP
+   257: CSTI 11
+   259: ADD
+   260: STACKADDR
+   261: GETBP
+   262: CSTI 8
+   264: ADD
+   265: STACKADDR
+   266: LDD
+   267: PUSHLAB L2_class_C
+   269: HEAPALLOC 4 1
+   272: HEAPCOPY 1
+   274: VCALL 2 2
+   277: STD
+   278: INCSP -1
+   280: NIL
+   281: GETBP
+   282: CSTI 12
+   284: ADD
+   285: STACKADDR
+   286: GETBP
+   287: CSTI 8
+   289: ADD
+   290: STACKADDR
+   291: LDD
+   292: PUSHLAB L3_class_D
+   294: HEAPALLOC 4 1
+   297: HEAPCOPY 1
+   299: VCALL 2 2
+   302: STD
+   303: INCSP -1
+   305: NIL
+   306: GETBP
+   307: CSTI 13
+   309: ADD
+   310: STACKADDR
+   311: GETBP
+   312: CSTI 8
+   314: ADD
+   315: STACKADDR
+   316: LDD
+   317: PUSHLAB L3_class_D
+   319: HEAPALLOC 4 1
+   322: HEAPCOPY 1
+   324: VCALL 2 2
+   327: STD
+   328: INCSP -1
+   330: GETBP
+   331: CSTI 2
+   333: ADD
+   334: STACKADDR
+   335: LDD
+   336: CSTI 1
+   338: VCALL 2 1
+   341: PRINTB
+   342: PRINTNL
+   343: INCSP -1
+   345: GETBP
+   346: CSTI 2
+   348: ADD
+   349: STACKADDR
+   350: LDD
+   351: PUSHLAB L2_class_C
+   353: HEAPALLOC 4 1
+   356: HEAPCOPY 1
+   358: VCALL 2 5
+   361: INCSP -1
+   363: GETBP
+   364: CSTI 2
+   366: ADD
+   367: STACKADDR
+   368: LDD
+   369: PUSHLAB L3_class_D
+   371: HEAPALLOC 4 1
+   374: HEAPCOPY 1
+   376: VCALL 2 6
+   379: INCSP -1
+   381: GETBP
+   382: CSTI 2
+   384: ADD
+   385: STACKADDR
+   386: LDD
+   387: CSTI 0
+   389: VCALL 2 7
+   392: PRINTB
+   393: INCSP -1
+   395: RET 13
+   397: INCSP -13
+LABEL L14_class_B
+   399: LabelAddr L4_f
+   400: LabelAddr L5_f
+   401: LabelAddr L9_g
+   402: LabelAddr L8_f
+   403: LabelAddr L10_g
+   404: LabelAddr L11_superf
+   405: LabelAddr L12_superf
+   406: LabelAddr L13_superf
+LABEL L8_f
+   407: CSTI 3
+   409: PRINTI
+   410: PRINTNL
+   411: INCSP -1
+   413: PUSHLAB L3_class_D
+   415: HEAPALLOC 4 1
+   418: HEAPCOPY 1
+   420: RET 2
+   422: INCSP 0
+LABEL L9_g
+   424: CSTI 4
+   426: PRINTI
+   427: PRINTNL
+   428: INCSP -1
+   430: PUSHLAB L2_class_C
+   432: HEAPALLOC 4 1
+   435: HEAPCOPY 1
+   437: RET 2
+   439: INCSP 0
+LABEL L10_g
+   441: CSTI 5
+   443: PRINTI
+   444: PRINTNL
+   445: INCSP -1
+   447: PUSHLAB L3_class_D
+   449: HEAPALLOC 4 1
+   452: HEAPCOPY 1
+   454: RET 2
+   456: INCSP 0
+LABEL L11_superf
+   458: CSTI 7
+   460: PRINTI
+   461: INCSP -1
+   463: GETBP
+   464: CSTI 0
+   466: ADD
+   467: STACKADDR
+   468: LDD
+   469: GETBP
+   470: CSTI 1
+   472: ADD
+   473: STACKADDR
+   474: LDD
+   475: CALL 2 L4_f
+   478: RET 2
+   480: INCSP 0
+LABEL L12_superf
+   482: CSTI 8
+   484: PRINTI
+   485: INCSP -1
+   487: GETBP
+   488: CSTI 0
+   490: ADD
+   491: STACKADDR
+   492: LDD
+   493: GETBP
+   494: CSTI 1
+   496: ADD
+   497: STACKADDR
+   498: LDD
+   499: CALL 2 L4_f
+   502: RET 2
+   504: INCSP 0
+LABEL L13_superf
+   506: CSTI 9
+   508: PRINTI
+   509: INCSP -1
+   511: GETBP
+   512: CSTI 0
+   514: ADD
+   515: STACKADDR
+   516: LDD
+   517: GETBP
+   518: CSTI 1
+   520: ADD
+   521: STACKADDR
+   522: LDD
+   523: CALL 2 L5_f
+   526: RET 2
+   528: INCSP 0
+LABEL L7_class_A
+   530: LabelAddr L4_f
+   531: LabelAddr L5_f
+   532: LabelAddr L6_g
+LABEL L4_f
+   533: CSTI 1
+   535: PRINTI
+   536: PRINTNL
+   537: INCSP -1
+   539: PUSHLAB L2_class_C
+   541: HEAPALLOC 4 1
+   544: HEAPCOPY 1
+   546: RET 2
+   548: INCSP 0
+LABEL L5_f
+   550: CSTI 6
+   552: PRINTI
+   553: INCSP -1
+   555: GETBP
+   556: CSTI 1
+   558: ADD
+   559: STACKADDR
+   560: LDD
+   561: RET 2
+   563: INCSP 0
+LABEL L6_g
+   565: CSTI 2
+   567: PRINTI
+   568: PRINTNL
+   569: INCSP -1
+   571: PUSHLAB L2_class_C
+   573: HEAPALLOC 4 1
+   576: HEAPCOPY 1
+   578: RET 2
+   580: INCSP 0
+LABEL L3_class_D
+LABEL L2_class_C
+LABEL L1_class_Object
+
+DEBUG Machine.code2insts.LabEnv: [("L1_class_Object", 582); ("L2_class_C", 582); ("L3_class_D", 582);
+ ("L6_g", 565); ("L5_f", 550); ("L4_f", 533); ("L7_class_A", 530);
+ ("L13_superf", 506); ("L12_superf", 482); ("L11_superf", 458); ("L10_g", 441);
+ ("L9_g", 424); ("L8_f", 407); ("L14_class_B", 399); ("L15_main", 14);
+ ("L16_class_Main", 13)]
