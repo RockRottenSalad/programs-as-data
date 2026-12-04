@@ -449,7 +449,27 @@ class Main:
 
 4. For example ex26.java, write up the local variable environment for method main in class Main after the last print statement.
 
-What
+Here's something we threw together in 5 minutes. Hopefully it's correct, we
+didn't double-check anything.
+
+```
+[
+B a -> A,
+B b -> B,
+D d -> C,
+C c -> C,
+C c2 -> C,
+D d2 -> C,
+D c3 -> C,
+A ba -> B,
+C c4 -> D,
+C c5 -> C,
+C c6 -> C,
+C c7 -> D,
+Object o -> D,
+]
+```
+
 
 
 # Exercise 2.4
@@ -460,7 +480,7 @@ What
 > the environments to lay out the class descriptors; see Sect. 2.2.6.
 > Compile programs with option -verbose and verify your write up.
 
-I would assume we have something like the following for example 14:
+We assume that we have something like the following for example 14:
 
 ```
 Class env:
