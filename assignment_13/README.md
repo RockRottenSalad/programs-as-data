@@ -45,6 +45,7 @@ stack trace dump.
 
 > What is the purpose of the class label for class B?
 
+It marks the start of the virtual table for the `B` class.
 
 > What is the index of field `B.i` in instance objects of type B?
 
@@ -166,6 +167,7 @@ LABEL L5_fSuper
 > • Explain the bytecode instructions for method `f()` in class B. For instance, what
 index in the instance object is used to access field `this.i2`.
 
+(TODO)
 
 ```
 LABEL L4_f
@@ -233,12 +235,6 @@ Class `B` inherits from `A` and overloads `f` with `f: D -> D`. `A`'s `g` is ove
 > • For example ex26.java, write up the local variable environment for method main in class Main after the last print statement.
 
 (TODO)
-
-```
-{ 
-a -> A
-}
-```
 
 
 # Exercise 2.4
