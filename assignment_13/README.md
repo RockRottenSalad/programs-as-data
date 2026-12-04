@@ -315,6 +315,8 @@ VERBOSE: Class Environment:
 
 ## ex15.java
 
+Like before, we start off with the writeup and then compare it with the verbose output.
+
 ```
 class Node:
 
