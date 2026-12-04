@@ -232,9 +232,147 @@ Class `B` inherits from `A` and overloads `f` with `f: D -> D`. `A`'s `g` is ove
 
 > • For example ex26.java, write up the local variable environment for method main in class Main after the last print statement.
 
+(TODO)
 
 ```
 { 
 a -> A
 }
 ```
+
+
+# Exercise 2.4
+
+> The compiler’s field environment (Sect. 2.2.5), virtual method table
+environment (Sect. 2.2.6), and class environment (Sect. 2.2.7) are essential for the
+compilation of field access and method invocation.
+Write up the environments for programs ex14.java and ex15.java. Use
+the environments to lay out the class descriptors; see Sect. 2.2.6.
+Compile programs with option -verbose and verify your write up.
+
+
+## ex14.java
+
+We start off first by writing up the environment for program `ex14.java`. The
+integers here represents the offset of the field or method.
+
+```
+class B:
+
+# B has a single field, `x` of type int
+Fields:
+[B.x(int) -> 1]
+
+# B has a single method, `m` which takes no parameters but returns an int
+Virtual Table:
+[(m, ()) -> 0]
+
+class C extends B:
+
+# C inherits the B class, so it also has the `x` field inherited from `B`
+Fields:
+[B.x(int) -> 1, A.x(boolean) -> 2]
+
+# Since C Inherits B, it has the method `m` from B
+Virtual Table:
+[(m, ()) -> 0]
+
+class Main:
+
+# No fields.
+Fields:
+[]
+
+# It only has the main method in the vtable
+[(main, ()) -> 0]
+```
+
+Now we can compare our writeup with the the verbose output and see that it matches quite nicely.
+
+```
+VERBOSE: Class Environment:
+  B (L3_class_B): Object:
+  Field Environment with next offset 2:
+    B.x:int -> 1
+  vTable Environment with next offset 1:
+    (m, ()) -> (0,L2_m)
+  C (L4_class_C): B:
+  Field Environment with next offset 3:
+    B.x:int -> 1
+    C.x:boolean -> 2
+  vTable Environment with next offset 1:
+    (m, ()) -> (0,L2_m)
+  Main (L6_class_Main): Object:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 1:
+    (main, ()) -> (0,L5_main)
+  Object (L1_class_Object): :
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+```
+
+## ex15.java
+
+```
+class Node:
+
+# Node has 3 fields, `next` & `prev` of type `Node`. And `item` of type `int`.
+Fields:
+[Node.next(Node) -> 1, Node.prev(Node) -> 2, Node.item(int) -> 3]
+
+# Node has no methods
+Virtual Table:
+[]
+
+class LinkedList:
+
+# This class has two fields.
+Fields:
+[LinkedList.first(Node) -> 1, LinkedList.last(Node) -> 2]
+
+# This class ahs three methods.
+Virtual Table:
+[(addLast, (int)) -> 0, (printForwards, ()) -> 1, (printBackwards, ()) -> 2]
+
+class Main:
+
+# No fields.
+Fields:
+[]
+
+# It only has a main method
+[(main, (int)) -> 0]
+```
+
+We can finally compare our writeup with the verbose output and see that this also matches nicely.
+
+```
+VERBOSE: Class Environment:
+  LinkedList (L8_class_LinkedList): Object:
+  Field Environment with next offset 3:
+    LinkedList.first:Node -> 1
+    LinkedList.last:Node -> 2
+  vTable Environment with next offset 3:
+    (addLast, (int)) -> (0,L5_addLast)
+    (printBackwards, ()) -> (2,L7_printBackwards)
+    (printForwards, ()) -> (1,L6_printForwards)
+  Main (L3_class_Main): Object:
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 1:
+    (main, (int)) -> (0,L2_main)
+  Node (L4_class_Node): Object:
+  Field Environment with next offset 4:
+    Node.item:int -> 3
+    Node.next:Node -> 1
+    Node.prev:Node -> 2
+  vTable Environment with next offset 0:
+
+  Object (L1_class_Object): :
+  Field Environment with next offset 1:
+
+  vTable Environment with next offset 0:
+```
+
